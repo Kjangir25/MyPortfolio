@@ -1,0 +1,6 @@
+{
+  "name": "Vol. 01 — Clara Vance Portfolio",
+  "description": "Minimalist print-inspired editorial portfolio showcasing design systems, digital monographs, and front-end engineering by Clara Vance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
