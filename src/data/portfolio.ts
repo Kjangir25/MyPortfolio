@@ -119,11 +119,11 @@ export const SKILL_GROUPS: SkillGroup[] = [
     shortLabel: '02 · Backend & Database',
     title: 'Backend & Database',
     description:
-      'Designing RESTful APIs, relational data schemas, JWT & Google OAuth authentication flows, and real-time backend synchronization.',
+      'Designing RESTful APIs, relational data schemas, and real-time backend synchronization.',
     categories: [
       { label: 'Backend', items: 'Node.js, Python, Flask, REST APIs' },
-      { label: 'Database & Auth', items: 'SQL, Supabase, JWT Auth, Google OAuth' },
-      { label: 'Integrations', items: 'AI Scoring Models, Gmail SMTP Alerts' },
+      { label: 'Database & Auth', items: 'SQL, Supabase' },
+      { label: 'Integrations', items: 'AI Scoring Models' },
     ],
   },
   {
@@ -132,10 +132,10 @@ export const SKILL_GROUPS: SkillGroup[] = [
     shortLabel: '03 · Tools & Platforms',
     title: 'Tools & Platforms',
     description:
-      'Managing structured Git repositories, rapid Vite bundling, and seamless production deployments on Vercel and Render.',
+      'Managing structured Git repositories, rapid Vite bundling, and seamless production deployments on Vercel.',
     categories: [
       { label: 'Version Control', items: 'Git, GitHub' },
-      { label: 'Deployment & Workflow', items: 'Vercel, Render, Vite, VS Code' },
+      { label: 'Deployment & Workflow', items: 'Vercel, Vite, VS Code' },
       { label: 'Languages', items: 'English, Hindi' },
     ],
   },
